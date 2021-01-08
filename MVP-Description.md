@@ -14,5 +14,3 @@ For the delivery part a form to register side effects could help better understa
 
 Some analytics would be nice - how much manufactured, how much is in transfer, how much delivered etc.
 
-DHL example of package tracking:
-![DHL Example](https://cdn.elextensions.com/wp-content/uploads/2019/06/dhl-tracking-page-2.jpg)
