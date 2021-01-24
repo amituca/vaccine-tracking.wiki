@@ -1,5 +1,9 @@
 Welcome to the vaccine-tracking wiki!
 
+For more details read:
+* [MVP Description](https://github.com/amituca/vaccine-tracking/wiki/MVP-Description)
+* [Supply Chain & Patient Vaccination card scenarios](https://github.com/amituca/vaccine-tracking/wiki/Scenarios:-Supply-Chain-&-Patient-Vaccination-Card)
+
 The aim of this project is to develop an open source (and free as in free beer) solution to track the deployment in the global supply chain. Blockchain is a good starting candidate to achieve this vision while respecting some fundamental principles:
 
 - Data privacy & Security is key. No one single private entity or government controls the entire data.
